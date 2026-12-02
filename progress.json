@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-02T08:52:52.367Z",
+  "items": {
+    "problem:1995": {
+      "kind": "problem",
+      "id": "1995",
+      "title": "Train a Tiny MLP on Your Value Engine",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1995",
+      "path": "problems/1995-train-a-tiny-mlp-on-your-value-engine",
+      "first_solved_at": "2026-12-02T08:52:43.257Z",
+      "last_pushed_at": "2026-12-02T08:52:43.257Z",
+      "language": "python",
+      "lines": 185
+    }
+  }
+}
