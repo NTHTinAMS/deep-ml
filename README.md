@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 1 problems · 1 labs · 4 math · 1 intuition
+**8** solved · 2 problems · 1 labs · 4 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Implement Xavier/Glorot Weight Initialization](https://www.deep-ml.com/problems/289) | medium | 2026-12-05 | [solution](problems/0289-implement-xavier-glorot-weight-initialization) |
 | [Train a Tiny MLP on Your Value Engine](https://www.deep-ml.com/problems/1995) | medium | 2026-12-02 | [solution](problems/1995-train-a-tiny-mlp-on-your-value-engine) |
 
 ## Labs
