@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:19:44.310Z",
+  "generated_at": "2026-12-05T15:22:03.203Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -96,6 +96,19 @@
       "last_pushed_at": "2026-12-05T15:19:42.539Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:290": {
+      "kind": "problem",
+      "id": "290",
+      "title": "Implement He Weight Initialization",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/290",
+      "path": "problems/0290-implement-he-weight-initialization",
+      "first_solved_at": "2026-12-05T15:22:01.722Z",
+      "last_pushed_at": "2026-12-05T15:22:01.722Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
