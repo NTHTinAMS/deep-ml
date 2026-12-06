@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:10:54.761Z",
+  "generated_at": "2026-12-06T04:11:28.761Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -148,6 +148,19 @@
       "last_pushed_at": "2026-12-06T04:10:53.055Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:880": {
+      "kind": "problem",
+      "id": "880",
+      "title": "Create a Float Tensor from a Python List",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/880",
+      "path": "problems/0880-create-a-float-tensor-from-a-python-list",
+      "first_solved_at": "2026-12-06T04:11:27.088Z",
+      "last_pushed_at": "2026-12-06T04:11:27.088Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
