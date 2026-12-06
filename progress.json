@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:22:03.203Z",
+  "generated_at": "2026-12-06T03:20:25.906Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -109,6 +109,19 @@
       "last_pushed_at": "2026-12-05T15:22:01.722Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:1996": {
+      "kind": "problem",
+      "id": "1996",
+      "title": "Activation Health Check: Saturated and Dead tanh Units",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1996",
+      "path": "problems/1996-activation-health-check-saturated-and-dead-tanh-units",
+      "first_solved_at": "2026-12-06T03:20:23.878Z",
+      "last_pushed_at": "2026-12-06T03:20:23.878Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
