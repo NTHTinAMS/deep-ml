@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 4 problems · 1 labs · 4 math · 1 intuition
+**11** solved · 5 problems · 1 labs · 4 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Activation Health Check: Saturated and Dead tanh Units](https://www.deep-ml.com/problems/1996) | easy | 2026-12-06 | [solution](problems/1996-activation-health-check-saturated-and-dead-tanh-units) |
 | [Implement He Weight Initialization](https://www.deep-ml.com/problems/290) | easy | 2026-12-05 | [solution](problems/0290-implement-he-weight-initialization) |
+| [Update-to-Data Ratio: Which Layers Train Too Fast?](https://www.deep-ml.com/problems/1997) | easy | 2026-12-06 | [solution](problems/1997-update-to-data-ratio-which-layers-train-too-fast) |
 | [Implement Xavier/Glorot Weight Initialization](https://www.deep-ml.com/problems/289) | medium | 2026-12-05 | [solution](problems/0289-implement-xavier-glorot-weight-initialization) |
 | [Train a Tiny MLP on Your Value Engine](https://www.deep-ml.com/problems/1995) | medium | 2026-12-02 | [solution](problems/1995-train-a-tiny-mlp-on-your-value-engine) |
 

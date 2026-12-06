@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:20:25.906Z",
+  "generated_at": "2026-12-06T03:53:37.620Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -122,6 +122,19 @@
       "last_pushed_at": "2026-12-06T03:20:23.878Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:1997": {
+      "kind": "problem",
+      "id": "1997",
+      "title": "Update-to-Data Ratio: Which Layers Train Too Fast?",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1997",
+      "path": "problems/1997-update-to-data-ratio-which-layers-train-too-fast",
+      "first_solved_at": "2026-12-06T03:53:33.691Z",
+      "last_pushed_at": "2026-12-06T03:53:33.691Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
