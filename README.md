@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**24** solved · 18 problems · 1 labs · 4 math · 1 intuition
+**25** solved · 19 problems · 1 labs · 4 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement He Weight Initialization](https://www.deep-ml.com/problems/290) | easy | 2026-12-05 | [solution](problems/0290-implement-he-weight-initialization) |
 | [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/1221) | easy | 2026-12-06 | [solution](problems/1221-reshape-and-transpose-a-tensor) |
 | [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/881) | easy | 2026-12-06 | [solution](problems/0881-reshape-and-transpose-a-tensor) |
+| [Run One Training Step: Forward, Loss, Backward, Optimizer](https://www.deep-ml.com/problems/886) | easy | 2026-12-06 | [solution](problems/0886-run-one-training-step-forward-loss-backward-optimizer) |
 | [Single Linear Neuron Forward](https://www.deep-ml.com/problems/1224) | easy | 2026-12-06 | [solution](problems/1224-single-linear-neuron-forward) |
 | [Update-to-Data Ratio: Which Layers Train Too Fast?](https://www.deep-ml.com/problems/1997) | easy | 2026-12-06 | [solution](problems/1997-update-to-data-ratio-which-layers-train-too-fast) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-06 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
