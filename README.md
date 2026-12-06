@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**22** solved · 16 problems · 1 labs · 4 math · 1 intuition
+**23** solved · 17 problems · 1 labs · 4 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement He Weight Initialization](https://www.deep-ml.com/problems/290) | easy | 2026-12-05 | [solution](problems/0290-implement-he-weight-initialization) |
 | [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/1221) | easy | 2026-12-06 | [solution](problems/1221-reshape-and-transpose-a-tensor) |
 | [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/881) | easy | 2026-12-06 | [solution](problems/0881-reshape-and-transpose-a-tensor) |
+| [Single Linear Neuron Forward](https://www.deep-ml.com/problems/1224) | easy | 2026-12-06 | [solution](problems/1224-single-linear-neuron-forward) |
 | [Update-to-Data Ratio: Which Layers Train Too Fast?](https://www.deep-ml.com/problems/1997) | easy | 2026-12-06 | [solution](problems/1997-update-to-data-ratio-which-layers-train-too-fast) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-06 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
 | [Implement Xavier/Glorot Weight Initialization](https://www.deep-ml.com/problems/289) | medium | 2026-12-05 | [solution](problems/0289-implement-xavier-glorot-weight-initialization) |
