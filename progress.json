@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:01:41.307Z",
+  "generated_at": "2026-12-07T03:15:39.113Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -467,6 +467,17 @@
       "path": "math/0037-taylor-expansions-and-local-quadratic-models",
       "first_solved_at": "2026-12-07T02:01:38.389Z",
       "last_pushed_at": "2026-12-07T02:01:38.389Z"
+    },
+    "math:417": {
+      "kind": "math",
+      "id": "417",
+      "title": "Exact and Armijo Line Search",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/417",
+      "path": "math/0417-exact-and-armijo-line-search",
+      "first_solved_at": "2026-12-07T03:15:36.018Z",
+      "last_pushed_at": "2026-12-07T03:15:36.018Z"
     }
   }
 }

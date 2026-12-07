@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**37** solved · 27 problems · 2 labs · 7 math · 1 intuition
+**38** solved · 27 problems · 2 labs · 8 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -54,6 +54,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Expectation and Variance Algebra](https://www.deep-ml.com/math-problems/33) | easy | 2026-12-03 | [solution](math/0033-expectation-and-variance-algebra) |
 | [Why Constant Initialization Fails: Symmetric Hidden Units Get Identical Gradients](https://www.deep-ml.com/math-problems/622) | easy | 2026-12-05 | [solution](math/0622-why-constant-initialization-fails-symmetric-hidden-units-get-identical-gradients) |
 | [Condition Numbers: Why the Determinant Lies About Near-Singularity](https://www.deep-ml.com/math-problems/412) | medium | 2026-12-06 | [solution](math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity) |
+| [Exact and Armijo Line Search](https://www.deep-ml.com/math-problems/417) | medium | 2026-12-07 | [solution](math/0417-exact-and-armijo-line-search) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-03 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Step Size, Condition Number and the Zig-Zag](https://www.deep-ml.com/math-problems/416) | medium | 2026-12-06 | [solution](math/0416-step-size-condition-number-and-the-zig-zag) |
 | [Taylor Expansions and Local Quadratic Models](https://www.deep-ml.com/math-problems/37) | medium | 2026-12-07 | [solution](math/0037-taylor-expansions-and-local-quadratic-models) |
