@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**38** solved · 27 problems · 2 labs · 8 math · 1 intuition
+**39** solved · 27 problems · 2 labs · 9 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -59,6 +59,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Step Size, Condition Number and the Zig-Zag](https://www.deep-ml.com/math-problems/416) | medium | 2026-12-06 | [solution](math/0416-step-size-condition-number-and-the-zig-zag) |
 | [Taylor Expansions and Local Quadratic Models](https://www.deep-ml.com/math-problems/37) | medium | 2026-12-07 | [solution](math/0037-taylor-expansions-and-local-quadratic-models) |
 | [Variance Preservation and He/Glorot Scaling](https://www.deep-ml.com/math-problems/131) | medium | 2026-12-05 | [solution](math/0131-variance-preservation-and-he-glorot-scaling) |
+| [BFGS: the Secant Condition and a Rank-Two Update](https://www.deep-ml.com/math-problems/420) | hard | 2026-12-07 | [solution](math/0420-bfgs-the-secant-condition-and-a-rank-two-update) |
 
 ## Intuition
 
