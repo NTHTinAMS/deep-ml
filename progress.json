@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:11:40.585Z",
+  "generated_at": "2026-12-07T09:29:07.859Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -489,6 +489,19 @@
       "path": "math/0420-bfgs-the-secant-condition-and-a-rank-two-update",
       "first_solved_at": "2026-12-07T09:11:37.695Z",
       "last_pushed_at": "2026-12-07T09:11:37.695Z"
+    },
+    "problem:1780": {
+      "kind": "problem",
+      "id": "1780",
+      "title": "Steepest Descent with Exact and Armijo Line Search",
+      "difficulty": "medium",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/1780",
+      "path": "problems/1780-steepest-descent-with-exact-and-armijo-line-search",
+      "first_solved_at": "2026-12-07T09:29:04.676Z",
+      "last_pushed_at": "2026-12-07T09:29:04.676Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
