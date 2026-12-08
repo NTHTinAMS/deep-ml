@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:03:06.942Z",
+  "generated_at": "2026-12-08T04:27:06.569Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -554,6 +554,17 @@
       "last_pushed_at": "2026-12-08T03:03:03.038Z",
       "language": "python",
       "lines": 11
+    },
+    "math:656": {
+      "kind": "math",
+      "id": "656",
+      "title": "Exponential Smoothing as a Weighted Average: Weights, Memory and the Effective Window",
+      "difficulty": "easy",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/656",
+      "path": "math/0656-exponential-smoothing-as-a-weighted-average-weights-memory-and-the-effective-window",
+      "first_solved_at": "2026-12-08T04:27:01.697Z",
+      "last_pushed_at": "2026-12-08T04:27:01.697Z"
     }
   }
 }
