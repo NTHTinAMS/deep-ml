@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**46** solved · 28 problems · 2 labs · 11 math · 5 intuition
+**47** solved · 28 problems · 2 labs · 12 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -56,6 +56,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Exponential Smoothing as a Weighted Average: Weights, Memory and the Effective Window](https://www.deep-ml.com/math-problems/656) | easy | 2026-12-08 | [solution](math/0656-exponential-smoothing-as-a-weighted-average-weights-memory-and-the-effective-window) |
 | [Logarithmic Differentiation: The Derivative and Domain of x^x](https://www.deep-ml.com/math-problems/623) | easy | 2026-12-08 | [solution](math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x) |
 | [Why Constant Initialization Fails: Symmetric Hidden Units Get Identical Gradients](https://www.deep-ml.com/math-problems/622) | easy | 2026-12-05 | [solution](math/0622-why-constant-initialization-fails-symmetric-hidden-units-get-identical-gradients) |
+| [Adam Bias Correction](https://www.deep-ml.com/math-problems/132) | medium | 2026-12-09 | [solution](math/0132-adam-bias-correction) |
 | [Condition Numbers: Why the Determinant Lies About Near-Singularity](https://www.deep-ml.com/math-problems/412) | medium | 2026-12-06 | [solution](math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity) |
 | [Exact and Armijo Line Search](https://www.deep-ml.com/math-problems/417) | medium | 2026-12-07 | [solution](math/0417-exact-and-armijo-line-search) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-03 | [solution](math/0032-softmax-and-cross-entropy) |
