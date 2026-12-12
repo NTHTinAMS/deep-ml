@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**61** solved · 34 problems · 2 labs · 17 math · 8 intuition
+**62** solved · 34 problems · 2 labs · 17 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -82,6 +82,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Don’t depend on the neighbours](https://www.deep-ml.com/intuition/dont-depend-on-neighbours) | easy | 2026-12-12 | [solution](intuition/dont-depend-on-neighbours-don-t-depend-on-the-neighbours) |
 | [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2026-12-03 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |
+| [Never be 100% sure](https://www.deep-ml.com/intuition/never-100-sure) | easy | 2026-12-12 | [solution](intuition/never-100-sure-never-be-100-sure) |
 | [One bad batch](https://www.deep-ml.com/intuition/one-bad-batch) | easy | 2026-12-08 | [solution](intuition/one-bad-batch-one-bad-batch) |
 | [One step size per direction](https://www.deep-ml.com/intuition/one-step-size-per-direction) | easy | 2026-12-07 | [solution](intuition/one-step-size-per-direction-one-step-size-per-direction) |
 | [Random no-shows](https://www.deep-ml.com/intuition/random-no-shows) | easy | 2026-12-12 | [solution](intuition/random-no-shows-random-no-shows) |
