@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**49** solved · 28 problems · 2 labs · 14 math · 5 intuition
+**50** solved · 28 problems · 2 labs · 14 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -74,6 +74,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2026-12-03 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |
 | [One bad batch](https://www.deep-ml.com/intuition/one-bad-batch) | easy | 2026-12-08 | [solution](intuition/one-bad-batch-one-bad-batch) |
 | [One step size per direction](https://www.deep-ml.com/intuition/one-step-size-per-direction) | easy | 2026-12-07 | [solution](intuition/one-step-size-per-direction-one-step-size-per-direction) |
+| [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-12 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 | [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-07 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
 | [The ball keeps rolling](https://www.deep-ml.com/intuition/ball-keeps-rolling) | easy | 2026-12-07 | [solution](intuition/ball-keeps-rolling-the-ball-keeps-rolling) |
 
