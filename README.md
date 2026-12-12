@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**55** solved · 30 problems · 2 labs · 17 math · 6 intuition
+**56** solved · 31 problems · 2 labs · 17 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -34,6 +34,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Save and Load Model Weights with state_dict](https://www.deep-ml.com/problems/888) | easy | 2026-12-06 | [solution](problems/0888-save-and-load-model-weights-with-state-dict) |
 | [Single Linear Neuron Forward](https://www.deep-ml.com/problems/1224) | easy | 2026-12-06 | [solution](problems/1224-single-linear-neuron-forward) |
 | [Update-to-Data Ratio: Which Layers Train Too Fast?](https://www.deep-ml.com/problems/1997) | easy | 2026-12-06 | [solution](problems/1997-update-to-data-ratio-which-layers-train-too-fast) |
+| [Bias-Variance Decomposition from Bootstrap](https://www.deep-ml.com/problems/804) | medium | 2026-12-12 | [solution](problems/0804-bias-variance-decomposition-from-bootstrap) |
 | [Custom Autograd Function: Swish Forward and Backward](https://www.deep-ml.com/problems/1399) | medium | 2026-12-06 | [solution](problems/1399-custom-autograd-function-swish-forward-and-backward) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-06 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
 | [Implement a Custom `autograd.Function`](https://www.deep-ml.com/problems/903) | medium | 2026-12-06 | [solution](problems/0903-implement-a-custom-autograd-function) |
