@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**51** solved · 28 problems · 2 labs · 15 math · 6 intuition
+**52** solved · 28 problems · 2 labs · 16 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -67,6 +67,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Taylor Expansions and Local Quadratic Models](https://www.deep-ml.com/math-problems/37) | medium | 2026-12-07 | [solution](math/0037-taylor-expansions-and-local-quadratic-models) |
 | [Variance Preservation and He/Glorot Scaling](https://www.deep-ml.com/math-problems/131) | medium | 2026-12-05 | [solution](math/0131-variance-preservation-and-he-glorot-scaling) |
 | [BFGS: the Secant Condition and a Rank-Two Update](https://www.deep-ml.com/math-problems/420) | hard | 2026-12-07 | [solution](math/0420-bfgs-the-secant-condition-and-a-rank-two-update) |
+| [Ridge vs Lasso: Constraint Geometry and Soft-Thresholding](https://www.deep-ml.com/math-problems/94) | hard | 2026-12-12 | [solution](math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding) |
 
 ## Intuition
 
