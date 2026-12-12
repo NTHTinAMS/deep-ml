@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**48** solved · 28 problems · 2 labs · 13 math · 5 intuition
+**49** solved · 28 problems · 2 labs · 14 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -57,6 +57,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Logarithmic Differentiation: The Derivative and Domain of x^x](https://www.deep-ml.com/math-problems/623) | easy | 2026-12-08 | [solution](math/0623-logarithmic-differentiation-the-derivative-and-domain-of-x-x) |
 | [Why Constant Initialization Fails: Symmetric Hidden Units Get Identical Gradients](https://www.deep-ml.com/math-problems/622) | easy | 2026-12-05 | [solution](math/0622-why-constant-initialization-fails-symmetric-hidden-units-get-identical-gradients) |
 | [Adam Bias Correction](https://www.deep-ml.com/math-problems/132) | medium | 2026-12-09 | [solution](math/0132-adam-bias-correction) |
+| [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2026-12-12 | [solution](math/0039-bias-variance-decomposition) |
 | [Condition Numbers: Why the Determinant Lies About Near-Singularity](https://www.deep-ml.com/math-problems/412) | medium | 2026-12-06 | [solution](math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity) |
 | [Exact and Armijo Line Search](https://www.deep-ml.com/math-problems/417) | medium | 2026-12-07 | [solution](math/0417-exact-and-armijo-line-search) |
 | [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-12-12 | [solution](math/0031-regularization-and-generalization) |
