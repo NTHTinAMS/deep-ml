@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:07:22.114Z",
+  "generated_at": "2026-12-12T09:20:39.582Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -644,6 +644,17 @@
       "path": "math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding",
       "first_solved_at": "2026-12-12T09:07:19.828Z",
       "last_pushed_at": "2026-12-12T09:07:19.828Z"
+    },
+    "math:26": {
+      "kind": "math",
+      "id": "26",
+      "title": "Maximum Likelihood and MAP",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/26",
+      "path": "math/0026-maximum-likelihood-and-map",
+      "first_solved_at": "2026-12-12T09:20:37.186Z",
+      "last_pushed_at": "2026-12-12T09:20:37.186Z"
     }
   }
 }
