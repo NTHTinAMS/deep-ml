@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:24:29.931Z",
+  "generated_at": "2026-12-12T09:58:48.248Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -668,6 +668,19 @@
       "last_pushed_at": "2026-12-12T09:24:27.516Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:198": {
+      "kind": "problem",
+      "id": "198",
+      "title": "Implement Weight Decay as L2 Regularization",
+      "difficulty": "easy",
+      "category": "Regularization",
+      "url": "https://www.deep-ml.com/problems/198",
+      "path": "problems/0198-implement-weight-decay-as-l2-regularization",
+      "first_solved_at": "2026-12-12T09:58:45.949Z",
+      "last_pushed_at": "2026-12-12T09:58:45.949Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
