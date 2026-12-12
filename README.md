@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**59** solved · 33 problems · 2 labs · 17 math · 7 intuition
+**60** solved · 34 problems · 2 labs · 17 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -40,6 +40,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-06 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
 | [Implement a Custom `autograd.Function`](https://www.deep-ml.com/problems/903) | medium | 2026-12-06 | [solution](problems/0903-implement-a-custom-autograd-function) |
 | [Implement Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115) | medium | 2026-12-12 | [solution](problems/0115-implement-batch-normalization-for-bchw-input) |
+| [Implement Layer Normalization for Sequence Data](https://www.deep-ml.com/problems/109) | medium | 2026-12-12 | [solution](problems/0109-implement-layer-normalization-for-sequence-data) |
 | [Implement Xavier/Glorot Weight Initialization](https://www.deep-ml.com/problems/289) | medium | 2026-12-05 | [solution](problems/0289-implement-xavier-glorot-weight-initialization) |
 | [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-12-06 | [solution](problems/1219-one-training-step) |
 | [Steepest Descent with Exact and Armijo Line Search](https://www.deep-ml.com/problems/1780) | medium | 2026-12-07 | [solution](problems/1780-steepest-descent-with-exact-and-armijo-line-search) |
