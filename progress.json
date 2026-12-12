@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:43:11.638Z",
+  "generated_at": "2026-12-12T04:31:47.241Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -587,6 +587,17 @@
       "path": "math/0132-adam-bias-correction",
       "first_solved_at": "2026-12-09T02:43:10.720Z",
       "last_pushed_at": "2026-12-09T02:43:10.720Z"
+    },
+    "math:31": {
+      "kind": "math",
+      "id": "31",
+      "title": "Regularization and Generalization",
+      "difficulty": "medium",
+      "category": "Bias-variance and L2 penalty",
+      "url": "https://www.deep-ml.com/math-problems/31",
+      "path": "math/0031-regularization-and-generalization",
+      "first_solved_at": "2026-12-12T04:31:44.502Z",
+      "last_pushed_at": "2026-12-12T04:31:44.502Z"
     }
   }
 }

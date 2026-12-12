@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**47** solved · 28 problems · 2 labs · 12 math · 5 intuition
+**48** solved · 28 problems · 2 labs · 13 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -59,6 +59,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Adam Bias Correction](https://www.deep-ml.com/math-problems/132) | medium | 2026-12-09 | [solution](math/0132-adam-bias-correction) |
 | [Condition Numbers: Why the Determinant Lies About Near-Singularity](https://www.deep-ml.com/math-problems/412) | medium | 2026-12-06 | [solution](math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity) |
 | [Exact and Armijo Line Search](https://www.deep-ml.com/math-problems/417) | medium | 2026-12-07 | [solution](math/0417-exact-and-armijo-line-search) |
+| [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-12-12 | [solution](math/0031-regularization-and-generalization) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-03 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Step Size, Condition Number and the Zig-Zag](https://www.deep-ml.com/math-problems/416) | medium | 2026-12-06 | [solution](math/0416-step-size-condition-number-and-the-zig-zag) |
 | [Taylor Expansions and Local Quadratic Models](https://www.deep-ml.com/math-problems/37) | medium | 2026-12-07 | [solution](math/0037-taylor-expansions-and-local-quadratic-models) |
