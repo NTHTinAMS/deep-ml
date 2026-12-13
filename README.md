@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**67** solved · 39 problems · 2 labs · 17 math · 9 intuition
+**68** solved · 40 problems · 2 labs · 17 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115) | medium | 2026-12-12 | [solution](problems/0115-implement-batch-normalization-for-bchw-input) |
 | [Implement Layer Normalization for Sequence Data](https://www.deep-ml.com/problems/109) | medium | 2026-12-12 | [solution](problems/0109-implement-layer-normalization-for-sequence-data) |
 | [Implement Xavier/Glorot Weight Initialization](https://www.deep-ml.com/problems/289) | medium | 2026-12-05 | [solution](problems/0289-implement-xavier-glorot-weight-initialization) |
+| [Numerically Stable Cross-Entropy](https://www.deep-ml.com/problems/914) | medium | 2026-12-13 | [solution](problems/0914-numerically-stable-cross-entropy) |
 | [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-12-06 | [solution](problems/1219-one-training-step) |
 | [Steepest Descent with Exact and Armijo Line Search](https://www.deep-ml.com/problems/1780) | medium | 2026-12-07 | [solution](problems/1780-steepest-descent-with-exact-and-armijo-line-search) |
 | [Train a Tiny MLP on Your Value Engine](https://www.deep-ml.com/problems/1995) | medium | 2026-12-02 | [solution](problems/1995-train-a-tiny-mlp-on-your-value-engine) |
