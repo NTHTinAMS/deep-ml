@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:15:21.355Z",
+  "generated_at": "2026-12-14T03:18:19.591Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -887,6 +887,17 @@
       "path": "math/0133-attention-as-a-soft-dictionary-lookup",
       "first_solved_at": "2026-12-14T02:15:19.691Z",
       "last_pushed_at": "2026-12-14T02:15:19.691Z"
+    },
+    "math:134": {
+      "kind": "math",
+      "id": "134",
+      "title": "Scaled Dot-Product Variance: Why Divide by the Square Root of d",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/134",
+      "path": "math/0134-scaled-dot-product-variance-why-divide-by-the-square-root-of-d",
+      "first_solved_at": "2026-12-14T03:18:17.627Z",
+      "last_pushed_at": "2026-12-14T03:18:17.627Z"
     }
   }
 }
