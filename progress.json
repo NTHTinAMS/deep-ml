@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:33:28.412Z",
+  "generated_at": "2026-12-14T01:54:26.887Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -863,6 +863,19 @@
       "last_pushed_at": "2026-12-13T04:33:25.980Z",
       "language": "python",
       "lines": 14
+    },
+    "intuition:listen-and-collect": {
+      "kind": "intuition",
+      "id": "listen-and-collect",
+      "title": "Listen and collect",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/listen-and-collect",
+      "path": "intuition/listen-and-collect-listen-and-collect",
+      "first_solved_at": "2026-12-14T01:54:24.944Z",
+      "last_pushed_at": "2026-12-14T01:54:24.944Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
