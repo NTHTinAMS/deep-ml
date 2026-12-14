@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:18:19.591Z",
+  "generated_at": "2026-12-14T04:43:32.037Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -898,6 +898,17 @@
       "path": "math/0134-scaled-dot-product-variance-why-divide-by-the-square-root-of-d",
       "first_solved_at": "2026-12-14T03:18:17.627Z",
       "last_pushed_at": "2026-12-14T03:18:17.627Z"
+    },
+    "math:231": {
+      "kind": "math",
+      "id": "231",
+      "title": "Multi-Head Attention: Parameters and FLOPs per Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/231",
+      "path": "math/0231-multi-head-attention-parameters-and-flops-per-layer",
+      "first_solved_at": "2026-12-14T04:43:30.075Z",
+      "last_pushed_at": "2026-12-14T04:43:30.075Z"
     }
   }
 }
