@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**73** solved · 40 problems · 2 labs · 20 math · 11 intuition
+**74** solved · 40 problems · 2 labs · 20 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -90,6 +90,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Don’t depend on the neighbours](https://www.deep-ml.com/intuition/dont-depend-on-neighbours) | easy | 2026-12-12 | [solution](intuition/dont-depend-on-neighbours-don-t-depend-on-the-neighbours) |
+| [Don’t peek](https://www.deep-ml.com/intuition/dont-peek) | easy | 2026-12-15 | [solution](intuition/dont-peek-don-t-peek) |
 | [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2026-12-03 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |
 | [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-14 | [solution](intuition/listen-and-collect-listen-and-collect) |
 | [Never be 100% sure](https://www.deep-ml.com/intuition/never-100-sure) | easy | 2026-12-12 | [solution](intuition/never-100-sure-never-be-100-sure) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:43:32.037Z",
+  "generated_at": "2026-12-15T02:30:23.208Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -909,6 +909,19 @@
       "path": "math/0231-multi-head-attention-parameters-and-flops-per-layer",
       "first_solved_at": "2026-12-14T04:43:30.075Z",
       "last_pushed_at": "2026-12-14T04:43:30.075Z"
+    },
+    "intuition:dont-peek": {
+      "kind": "intuition",
+      "id": "dont-peek",
+      "title": "Don’t peek",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/dont-peek",
+      "path": "intuition/dont-peek-don-t-peek",
+      "first_solved_at": "2026-12-15T02:30:20.692Z",
+      "last_pushed_at": "2026-12-15T02:30:20.692Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
