@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**76** solved · 42 problems · 2 labs · 20 math · 12 intuition
+**77** solved · 43 problems · 2 labs · 20 math · 12 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -36,6 +36,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Batch Normalizing Transform on a Mini-Batch](https://www.deep-ml.com/problems/2444) | easy | 2026-12-12 | [solution](problems/2444-the-batch-normalizing-transform-on-a-mini-batch) |
 | [Update-to-Data Ratio: Which Layers Train Too Fast?](https://www.deep-ml.com/problems/1997) | easy | 2026-12-06 | [solution](problems/1997-update-to-data-ratio-which-layers-train-too-fast) |
 | [Bias-Variance Decomposition from Bootstrap](https://www.deep-ml.com/problems/804) | medium | 2026-12-12 | [solution](problems/0804-bias-variance-decomposition-from-bootstrap) |
+| [Build Scaled Dot-Product Attention](https://www.deep-ml.com/problems/490) | medium | 2026-12-15 | [solution](problems/0490-build-scaled-dot-product-attention) |
 | [CosineAnnealingLR Learning Rate Scheduler](https://www.deep-ml.com/problems/155) | medium | 2026-12-13 | [solution](problems/0155-cosineannealinglr-learning-rate-scheduler) |
 | [Custom Autograd Function: Swish Forward and Backward](https://www.deep-ml.com/problems/1399) | medium | 2026-12-06 | [solution](problems/1399-custom-autograd-function-swish-forward-and-backward) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-13 | [solution](problems/0151-dropout-layer) |

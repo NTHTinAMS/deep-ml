@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:59:25.952Z",
+  "generated_at": "2026-12-15T03:08:21.731Z",
   "items": {
     "problem:1995": {
       "kind": "problem",
@@ -948,6 +948,19 @@
       "last_pushed_at": "2026-12-15T02:59:23.466Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:490": {
+      "kind": "problem",
+      "id": "490",
+      "title": "Build Scaled Dot-Product Attention",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/490",
+      "path": "problems/0490-build-scaled-dot-product-attention",
+      "first_solved_at": "2026-12-15T03:08:19.036Z",
+      "last_pushed_at": "2026-12-15T03:08:19.036Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
