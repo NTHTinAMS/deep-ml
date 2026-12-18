@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**84** solved · 47 problems · 3 labs · 20 math · 14 intuition
+**85** solved · 47 problems · 3 labs · 20 math · 15 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -102,6 +102,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Keep the original](https://www.deep-ml.com/intuition/keep-the-original) | easy | 2026-12-16 | [solution](intuition/keep-the-original-keep-the-original) |
 | [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2026-12-03 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |
 | [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-14 | [solution](intuition/listen-and-collect-listen-and-collect) |
+| [Merge the most common pair](https://www.deep-ml.com/intuition/merge-common-pair) | easy | 2026-12-18 | [solution](intuition/merge-common-pair-merge-the-most-common-pair) |
 | [Never be 100% sure](https://www.deep-ml.com/intuition/never-100-sure) | easy | 2026-12-12 | [solution](intuition/never-100-sure-never-be-100-sure) |
 | [One bad batch](https://www.deep-ml.com/intuition/one-bad-batch) | easy | 2026-12-08 | [solution](intuition/one-bad-batch-one-bad-batch) |
 | [One step size per direction](https://www.deep-ml.com/intuition/one-step-size-per-direction) | easy | 2026-12-07 | [solution](intuition/one-step-size-per-direction-one-step-size-per-direction) |
